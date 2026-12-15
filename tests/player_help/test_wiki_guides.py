@@ -138,21 +138,21 @@ class WikiGuideTests(unittest.TestCase):
                 self.assertIn(expected, self.prompt(corpus, status, question))
 
     def test_current_revision_changed_topics_reach_injected_transport(self):
-        self.assertEqual(bridge.WIKI_REVIEWED_REVISION, 'e4a4e251f3c6c0b9182d2a56b44f1231bfd3efb5')
+        self.assertEqual(bridge.WIKI_REVIEWED_REVISION, '2ce48887e5429be968800ce01c9bb6bad2a0b5a4')
         cases = {
-            'Chemistry': ('fb527ebaebe20838f780b4d8ec3e6e4ec5b18d26ed4900fb3b12e1e770567fa8',
+            'Chemistry': ('92afda1d61bfce73b4f69d540c97673f728b1707a6b3bc0a47aa9c253f53e192',
                           'chemistry reaction bench',
                           'The installed mixture stays inert, avoiding competing automatic reactions.',
                           'How do I use a laboratory reaction bench?'),
-            'Medical': ('e9d31ac5d931999048f179a4b98884d7642a75ad5f38ab27ac7b1e9ec63482dc',
+            'Medical': ('b3f8c0617572d4352049298a5b88d20c4b54f6038ced7bea82497f85197bd717',
                         'medical severe illness treatment penicillin',
                         'Continuous appropriate treatment pauses deterioration and cures the illness after three minutes.',
                         'How do I treat severe illness?'),
-            'Construction': ('d8eebb02435d4409fec74214d14ea239ab4f5a331b8ba6c7d506e5b2c99dc68f',
+            'Construction': ('44f73841ab3fdb995d4fde588b734b00e39a3412a9fd550c58933a809f0434cb',
                              'construction trench digging save',
                              'Partial trench digging and filling progress survives world saves, alongside trench layout and contents.',
                              'Does trench digging progress survive world saves?'),
-            'Trains': ('d5e92d85b38f8ba49772deb986acf445fa0c433269f23b9be227f6659e01a528',
+            'Trains': ('cda6307839a5931d8291108396c3e0b2ea945deadcc9fc3f373368da644311c2',
                        'train trains railway track locomotive station switcher rails wagon',
                        'A split switcher moves the vehicle one tile sideways without changing its heading.',
                        'How does a train switcher work?'),
